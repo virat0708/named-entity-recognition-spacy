@@ -1,0 +1,5 @@
+{"text": "Nisha Bhatia joined Accenture in Gurugram in 2023.", "entities": [[0, 12, "PERSON"], [20, 29, "ORG"], [33, 41, "GPE"], [45, 49, "DATE"]]}
+{"text": "The Galaxy Watch 7 costs INR 29,999 at Samsung.", "entities": [[4, 18, "PRODUCT"], [25, 35, "MONEY"], [39, 46, "ORG"]]}
+{"text": "The Education Technology Expo will be held in London in May.", "entities": [[4, 29, "EVENT"], [46, 52, "GPE"], [56, 59, "DATE"]]}
+{"text": "Manav Sethi works for Oracle in Austin, Texas.", "entities": [[0, 11, "PERSON"], [22, 28, "ORG"], [32, 38, "GPE"], [40, 45, "GPE"]]}
+{"text": "The company reported revenue of $14.2 billion in 2024.", "entities": [[32, 45, "MONEY"], [49, 53, "DATE"]]}

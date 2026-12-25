@@ -1,0 +1,33 @@
+FINAL RUN COMMANDS — Windows CMD
+
+1) Open CMD and go to your project folder:
+cd /d "D:\DSA\spacy_ner_advanced_project\spacy_ner_advanced"
+
+2) Activate environment:
+venv\Scripts\activate
+
+3) Install/verify dependencies:
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+python -m spacy download en_core_web_sm
+
+4) Run project checks:
+pytest -q
+
+5) Train transfer model:
+python train_transfer.py
+
+6) Evaluate all available models:
+python evaluate.py
+
+7) Test command-line prediction:
+python predict.py "Sundar Pichai is the CEO of Google and lives in California."
+
+8) Launch app:
+streamlit run app.py
+
+IMPORTANT:
+- This package contains a small educational dataset (30 train / 5 dev / 5 test).
+- Do not claim production accuracy or 90%+ results based on this tiny test set.
+- The transfer script saves to models\transfer_ner and does not overwrite models\custom_ner.
+- If you are using this package as a replacement, copy its files into your existing project folder, preserving your venv and models\custom_ner.

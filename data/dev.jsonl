@@ -1,0 +1,5 @@
+{"text": "OpenAI released GPT-4 in March 2023.", "entities": [[0, 6, "ORG"], [16, 21, "PRODUCT"], [25, 35, "DATE"]]}
+{"text": "The Mars Mission briefing took place in Washington.", "entities": [[4, 25, "EVENT"], [40, 50, "GPE"]]}
+{"text": "Vivek Joshi purchased a Lenovo ThinkPad for INR 80,000.", "entities": [[0, 11, "PERSON"], [24, 39, "PRODUCT"], [44, 54, "MONEY"]]}
+{"text": "The International Film Festival opens in Cannes next week.", "entities": [[4, 31, "EVENT"], [41, 47, "GPE"], [48, 57, "DATE"]]}
+{"text": "BMW operates a plant near Munich.", "entities": [[0, 3, "ORG"], [26, 32, "GPE"]]}

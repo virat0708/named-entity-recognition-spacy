@@ -1,0 +1,30 @@
+{"text": "Aarav Sharma joined Infosys in Bengaluru on 12 March 2024.", "entities": [[0, 12, "PERSON"], [20, 27, "ORG"], [31, 40, "GPE"], [44, 57, "DATE"]]}
+{"text": "Microsoft hired Priya Verma as a data scientist in Hyderabad.", "entities": [[0, 9, "ORG"], [16, 27, "PERSON"], [51, 60, "GPE"]]}
+{"text": "Tesla announced a new Model Y at its Berlin factory.", "entities": [[0, 5, "ORG"], [22, 29, "PRODUCT"], [37, 43, "GPE"]]}
+{"text": "Rohan Mehta paid INR 45,000 for a Samsung Galaxy S24.", "entities": [[0, 11, "PERSON"], [17, 27, "MONEY"], [34, 52, "PRODUCT"]]}
+{"text": "The World Health Organization opened an office in Geneva in June 2023.", "entities": [[4, 29, "ORG"], [50, 56, "GPE"], [60, 69, "DATE"]]}
+{"text": "Neha Gupta will attend the AI Summit in New Delhi on 8 January 2025.", "entities": [[0, 10, "PERSON"], [27, 36, "EVENT"], [40, 49, "GPE"], [53, 67, "DATE"]]}
+{"text": "Amazon acquired the startup for $2 million in 2022.", "entities": [[0, 6, "ORG"], [32, 42, "MONEY"], [46, 50, "DATE"]]}
+{"text": "Dr. Vikram Singh works at Apollo Hospitals in Chennai.", "entities": [[4, 16, "PERSON"], [26, 42, "ORG"], [46, 53, "GPE"]]}
+{"text": "The iPhone 16 was launched by Apple in California.", "entities": [[4, 13, "PRODUCT"], [30, 35, "ORG"], [39, 49, "GPE"]]}
+{"text": "Meera Nair moved from Kochi to Toronto last September.", "entities": [[0, 10, "PERSON"], [22, 27, "GPE"], [31, 38, "GPE"], [39, 53, "DATE"]]}
+{"text": "The United Nations hosted the Climate Action Forum in Paris.", "entities": [[4, 18, "ORG"], [30, 50, "EVENT"], [54, 59, "GPE"]]}
+{"text": "Rahul Das invested €5,000 in Acme Robotics on 3 May 2021.", "entities": [[0, 9, "PERSON"], [19, 25, "MONEY"], [29, 42, "ORG"], [46, 56, "DATE"]]}
+{"text": "Netflix released the series River Town in Mumbai.", "entities": [[0, 7, "ORG"], [28, 38, "PRODUCT"], [42, 48, "GPE"]]}
+{"text": "The annual Developer Conference starts in Singapore in October 2026.", "entities": [[11, 31, "EVENT"], [42, 51, "GPE"], [55, 67, "DATE"]]}
+{"text": "Ananya Rao bought a Dell XPS laptop for $1,200.", "entities": [[0, 10, "PERSON"], [20, 28, "PRODUCT"], [40, 46, "MONEY"]]}
+{"text": "IBM opened a research centre in Pune on Monday.", "entities": [[0, 3, "ORG"], [32, 36, "GPE"], [40, 46, "DATE"]]}
+{"text": "The Indian Space Research Organisation launched Chandrayaan-3 from Sriharikota.", "entities": [[4, 38, "ORG"], [48, 61, "PRODUCT"], [67, 78, "GPE"]]}
+{"text": "Karan Malhotra joined Wipro in Noida in 2020.", "entities": [[0, 14, "PERSON"], [22, 27, "ORG"], [31, 36, "GPE"], [40, 44, "DATE"]]}
+{"text": "The Pixel 9 smartphone is manufactured by Google.", "entities": [[4, 11, "PRODUCT"], [42, 48, "ORG"]]}
+{"text": "Sofia Martinez spoke at the Global Health Conference in Madrid.", "entities": [[0, 14, "PERSON"], [28, 52, "EVENT"], [56, 62, "GPE"]]}
+{"text": "Meta purchased the company for £8 million.", "entities": [[0, 4, "ORG"], [31, 41, "MONEY"]]}
+{"text": "Arjun Patel will travel to Dubai on 21 July 2025.", "entities": [[0, 11, "PERSON"], [27, 32, "GPE"], [36, 48, "DATE"]]}
+{"text": "Adobe introduced Firefly at its event in San Jose.", "entities": [[0, 5, "ORG"], [17, 24, "PRODUCT"], [32, 37, "EVENT"], [41, 49, "GPE"]]}
+{"text": "The European Central Bank is based in Frankfurt.", "entities": [[4, 25, "ORG"], [38, 47, "GPE"]]}
+{"text": "Isha Kapoor ordered a PlayStation 5 for INR 52,990.", "entities": [[0, 11, "PERSON"], [22, 35, "PRODUCT"], [40, 50, "MONEY"]]}
+{"text": "The World Economic Forum will meet in Davos in January 2027.", "entities": [[4, 24, "EVENT"], [38, 43, "GPE"], [47, 59, "DATE"]]}
+{"text": "Samsung employs engineers in Seoul and Austin.", "entities": [[0, 7, "ORG"], [29, 34, "GPE"], [39, 45, "GPE"]]}
+{"text": "Kabir Khan paid $250 for a GoPro HERO camera.", "entities": [[0, 10, "PERSON"], [16, 20, "MONEY"], [27, 37, "PRODUCT"]]}
+{"text": "The Red Cross organised a relief programme in Nepal.", "entities": [[4, 13, "ORG"], [26, 42, "EVENT"], [46, 51, "GPE"]]}
+{"text": "Ayesha Khan started at TCS in Jaipur on 1 April 2022.", "entities": [[0, 11, "PERSON"], [23, 26, "ORG"], [30, 36, "GPE"], [40, 52, "DATE"]]}
